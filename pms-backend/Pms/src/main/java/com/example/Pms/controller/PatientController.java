@@ -33,7 +33,7 @@ public class PatientController {
     public List<PatientModel> addPatients(@RequestBody List<PatientModel> patients) {
         return patientService.saveAllPatients(patients);
     }
-
+    
     // ===============================
     // GET - Get all patients
     // ===============================

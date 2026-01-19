@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PMS Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome (icons if needed later) -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="main-header">
+    <div class="logo">
+        <strong>PMS</strong> Dashboard
+    </div>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="add-patient.html">Add Patient</a>
+        <a href="credits.html">Credits</a>
+           <a href="diseases.html">Diseases</a>
+    </nav>
+</header>
+
+<!-- ================= DASHBOARD ================= -->
+<main>
+
+    <section class="dashboard">
+
+        <!-- ===== Stats Cards ===== -->
+        <div class="stats-grid">
+
+            <div class="stat-card glass">
+                <h4>Total Patients</h4>
+                <span id="totalPatients">0</span>
+            </div>
+
+            <div class="stat-card glass">
+                <h4>Male Patients</h4>
+                <span id="malePatients">0</span>
+            </div>
+
+            <div class="stat-card glass">
+                <h4>Female Patients</h4>
+                <span id="femalePatients">0</span>
+            </div>
+
+        </div>
+
+        <!-- ===== Chart Section ===== -->
+        <div class="chart-section glass fade-in">
+
+            <h2>Most Common Diseases (Worldwide)</h2>
+            <p class="chart-subtitle">
+                Global distribution based on healthcare statistics
+            </p>
+
+            <div class="chart-wrapper">
+                <canvas id="patientChart"></canvas>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <p>© 2026 Patient Management System</p>
+    <p class="footer-quote">“Healing begins with hope.”</p>
+</footer>
+
+<!-- ================= JS ================= -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
