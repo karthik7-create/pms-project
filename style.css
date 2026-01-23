@@ -1,0 +1,2135 @@
+/* =========================
+   Global Reset & Variables
+========================= */
+
+:root {
+  --primary: #0b5ed7;
+  --secondary: #0dcaf0;
+  --accent: #20c997;
+  --bg-light: #f5f9fc;
+  --text-dark: #1f2933;
+  --text-muted: #6c757d;
+  --card-bg: #ffffff;
+  --border-radius: 14px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Base Styles
+========================= */
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+main {
+  padding: 40px 8%;
+}
+
+h1, h2, h3 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--text-muted);
+  max-width: 800px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   Header & Navigation
+========================= */
+
+header {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  padding: 18px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow);
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 22px;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: #ffffff;
+  font-weight: 500;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   Card Layouts
+========================= */
+
+section {
+  margin-bottom: 50px;
+}
+
+.card,
+#stats div,
+section > section {
+  background: var(--card-bg);
+  padding: 24px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover,
+#stats div:hover,
+section > section:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   Dashboard Stats
+========================= */
+
+#stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+#stats div {
+  text-align: center;
+  font-size: 18px;
+}
+
+#stats span {
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--accent);
+  margin-top: 6px;
+}
+
+/* =========================
+   Forms (Add Patient)
+========================= */
+
+form {
+  background: var(--card-bg);
+  padding: 32px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  max-width: 520px;
+}
+
+label {
+  display: block;
+  margin-top: 18px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccd7e0;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(11, 94, 215, 0.15);
+}
+
+button {
+  margin-top: 24px;
+  padding: 12px;
+  width: 100%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   Doctors Page
+========================= */
+
+section > section {
+  margin-top: 20px;
+}
+
+section > section h3 {
+  margin-bottom: 6px;
+}
+
+section > section button {
+  width: auto;
+  padding: 10px 18px;
+  margin-top: 14px;
+}
+
+/* =========================
+   Disease Page
+========================= */
+
+section > section p {
+  margin-top: 6px;
+}
+
+/* =========================
+   Credits Page
+========================= */
+
+blockquote {
+  margin-top: 20px;
+  padding: 24px;
+  background: linear-gradient(135deg, #e3f2fd, #e6fcf5);
+  border-left: 6px solid var(--accent);
+  font-size: 20px;
+  font-style: italic;
+  border-radius: var(--border-radius);
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  main {
+    padding: 30px 6%;
+  }
+}
+/* ===============================
+   Root Theme Variables
+   =============================== */
+:root {
+    --primary: #1e88e5;
+    --secondary: #26c6da;
+    --accent: #e3f2fd;
+    --success: #4caf50;
+    --warning: #ffb300;
+    --danger: #e53935;
+
+    --bg-main: #f8fbff;
+    --bg-card: #ffffff;
+    --text-dark: #1f2933;
+    --text-muted: #6b7280;
+
+    --radius: 14px;
+    --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.12);
+
+    --transition: all 0.35s ease;
+}
+
+/* ===============================
+   Global Reset
+   =============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
+    background: linear-gradient(180deg, #eef7ff, #ffffff);
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+/* ===============================
+   Page Header
+   =============================== */
+.page-header {
+    text-align: center;
+    padding: 3.5rem 1.5rem;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #fff;
+}
+
+.page-header h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* ===============================
+   Intro Section
+   =============================== */
+.intro {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+/* ===============================
+   Disease Cards Grid
+   =============================== */
+section {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.disease-card {
+    background: var(--bg-card);
+    margin: 2.5rem auto;
+    padding: 2.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+    border-left: 6px solid var(--primary);
+}
+
+.disease-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* ===============================
+   Card Typography
+   =============================== */
+.disease-card h2 {
+    font-size: 1.8rem;
+    color: var(--primary);
+    margin-bottom: 1.2rem;
+}
+
+.disease-card h3 {
+    font-size: 1.05rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.4rem;
+    color: #374151;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.disease-card p {
+    color: var(--text-muted);
+    margin-bottom: 0.6rem;
+}
+
+/* ===============================
+   Lists
+   =============================== */
+.disease-card ul {
+    margin-left: 1.2rem;
+    margin-top: 0.4rem;
+}
+
+.disease-card ul li {
+    margin-bottom: 0.4rem;
+    color: #374151;
+}
+
+/* ===============================
+   Highlighted Notes
+   =============================== */
+.note {
+    margin-top: 1.2rem;
+    padding: 1rem 1.2rem;
+    background: var(--accent);
+    border-radius: 10px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+/* ===============================
+   Mental Health Highlight
+   =============================== */
+.disease-card.highlight {
+    border-left-color: var(--success);
+    background: linear-gradient(135deg, #ffffff, #f0fff4);
+}
+
+.disease-card.highlight h2 {
+    color: var(--success);
+}
+
+/* ===============================
+   Doctor Advice Section
+   =============================== */
+.doctor-advice {
+    margin: 4rem auto;
+    padding: 2.5rem;
+    background: #fffbea;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-soft);
+    border-left: 6px solid var(--warning);
+}
+
+.doctor-advice h2 {
+    color: #b45309;
+    margin-bottom: 1rem;
+}
+
+.doctor-advice ul li {
+    color: #78350f;
+}
+
+/* ===============================
+   Motivation Section
+   =============================== */
+.motivation {
+    margin: 5rem auto;
+    padding: 3rem 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+    border-radius: var(--radius);
+}
+
+.motivation blockquote {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--primary);
+    line-height: 1.6;
+}
+
+/* ===============================
+   Footer
+   =============================== */
+.page-footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: #f1f5f9;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ===============================
+   Responsive Design
+   =============================== */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .disease-card {
+        padding: 1.8rem;
+    }
+
+    .motivation blockquote {
+        font-size: 1.2rem;
+    }
+}
+.disease-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.disease-icon {
+    font-size: 2.6rem;
+    padding: 0.9rem;
+    border-radius: 50%;
+    background: #e3f2fd;
+    color: var(--primary);
+    animation: pulse-soft 3s infinite;
+}
+
+/* Icon color variations */
+.disease-icon.heart { color: #e53935; }
+.disease-icon.brain { color: #7e57c2; }
+.disease-icon.lung { color: #26a69a; }
+.disease-icon.mind { color: #43a047; }
+/* Entry animation */
+.animate.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.9s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Soft pulse for icons */
+@keyframes pulse-soft {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+.disease-card:hover .disease-icon {
+    background: var(--primary);
+    color: #fff;
+}
+/* ================================
+   GLOBAL RESET & VARIABLES
+================================ */
+:root {
+    --primary: #2f80ed;
+    --secondary: #56ccf2;
+    --success: #27ae60;
+    --warning: #f2994a;
+    --danger: #eb5757;
+    --bg-light: #f4f8fb;
+    --card-bg: #ffffff;
+    --text-dark: #2c3e50;
+    --text-muted: #6b7280;
+    --radius: 16px;
+    --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.12);
+    --transition: all 0.35s ease;
+    --font-main: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background: linear-gradient(135deg, #eaf6ff, #fdfefe);
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+/* ================================
+   PAGE CONTAINER
+================================ */
+.diseases-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.diseases-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.diseases-title h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.diseases-title p {
+    margin-top: 12px;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+/* ================================
+   GRID LAYOUT
+================================ */
+.disease-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 32px;
+}
+
+/* ================================
+   DISEASE CARD
+================================ */
+.disease-card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 30px;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.disease-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+.disease-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* ================================
+   CARD HEADER
+================================ */
+.disease-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.disease-icon {
+    font-size: 2.4rem;
+    padding: 16px;
+    border-radius: 50%;
+    color: white;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.disease-header h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+/* ================================
+   TEXT CONTENT
+================================ */
+.disease-desc {
+    margin: 14px 0 20px;
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.disease-card h3 {
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.disease-card ul {
+    margin-left: 20px;
+    margin-bottom: 12px;
+}
+
+.disease-card ul li {
+    margin-bottom: 6px;
+    color: var(--text-dark);
+}
+
+/* ================================
+   NOTE / TIP BOX
+================================ */
+.note {
+    margin-top: 18px;
+    padding: 14px 16px;
+    background: linear-gradient(135deg, #e0f7ec, #f0fffa);
+    border-left: 5px solid var(--success);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1e8449;
+}
+
+.note i {
+    font-size: 1.3rem;
+}
+
+/* ================================
+   ICON COLOR VARIANTS
+================================ */
+.heart {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.lung {
+    background: linear-gradient(135deg, #56ccf2, #2f80ed);
+}
+
+.brain {
+    background: linear-gradient(135deg, #9b51e0, #6a11cb);
+}
+
+.stomach {
+    background: linear-gradient(135deg, #f2994a, #f2c94c);
+}
+
+/* ================================
+   ANIMATIONS
+================================ */
+.animate {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.9s ease forwards;
+}
+
+.animate:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.animate:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.animate:nth-child(4) {
+    animation-delay: 0.6s;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .diseases-title h1 {
+        font-size: 2.1rem;
+    }
+
+    .disease-card {
+        padding: 24px;
+    }
+
+    .disease-header h2 {
+        font-size: 1.4rem;
+    }
+}
+/* ================= HERO SECTION ================= */
+.hero {
+    min-height: 90vh;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 8%;
+    background: linear-gradient(135deg, #eaf6ff, #ffffff);
+}
+
+/* LEFT CONTENT */
+.hero-content h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    line-height: 1.2;
+}
+
+.hero-content h1 span {
+    color: #2f80ed;
+}
+
+.hero-content p {
+    margin-top: 22px;
+    font-size: 1.15rem;
+    color: #6b7280;
+    max-width: 520px;
+}
+
+/* BUTTONS */
+.hero-actions {
+    margin-top: 36px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.35s ease;
+}
+
+.primary-btn {
+    background: linear-gradient(135deg, #2f80ed, #56ccf2);
+    color: white;
+    box-shadow: 0 10px 30px rgba(47, 128, 237, 0.35);
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(47, 128, 237, 0.45);
+}
+
+.secondary-btn {
+    border: 2px solid #2f80ed;
+    color: #2f80ed;
+    background: transparent;
+}
+
+.secondary-btn:hover {
+    background: #2f80ed;
+    color: white;
+}
+
+/* RIGHT VISUAL CARDS */
+.hero-visual {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.hero-card {
+    background: white;
+    padding: 26px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.35s ease;
+    animation: floatUp 1s ease forwards;
+}
+
+.hero-card i {
+    font-size: 2.2rem;
+    color: #2f80ed;
+    margin-bottom: 12px;
+}
+
+.hero-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+    color: #2c3e50;
+}
+
+.hero-card p {
+    font-size: 0.95rem;
+    color: #6b7280;
+}
+
+.hero-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+}
+
+/* FLOAT ANIMATION */
+@keyframes floatUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-visual {
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+    }
+}
+/* ================= TRUST SECTION ================= */
+.trust-section {
+    padding: 80px 8%;
+    background: #f9fcff;
+    text-align: center;
+}
+
+.trust-section h2 {
+    font-size: 2.4rem;
+    color: #2c3e50;
+    margin-bottom: 50px;
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.trust-card {
+    background: white;
+    padding: 30px 24px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.35s ease;
+}
+
+.trust-card i {
+    font-size: 2.4rem;
+    color: #2f80ed;
+    margin-bottom: 15px;
+}
+
+.trust-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.trust-card p {
+    font-size: 0.95rem;
+    color: #6b7280;
+}
+
+.trust-card:hover {
+    transform: translateY(-8px);
+}
+/* ================= STEPS SECTION ================= */
+.steps-section {
+    padding: 80px 8%;
+    background: white;
+    text-align: center;
+}
+
+.steps-section h2 {
+    font-size: 2.4rem;
+    margin-bottom: 60px;
+    color: #2c3e50;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+.step {
+    position: relative;
+    padding: 30px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #eaf6ff, #ffffff);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.step span {
+    display: inline-block;
+    width: 48px;
+    height: 48px;
+    background: #2f80ed;
+    color: white;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    line-height: 48px;
+    margin-bottom: 15px;
+}
+
+.step h3 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.step p {
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+
+.step:hover {
+    transform: translateY(-6px);
+}
+/* ================= COMFORT STRIP ================= */
+.comfort-strip {
+    background: linear-gradient(135deg, #2f80ed, #56ccf2);
+    padding: 30px 8%;
+    text-align: center;
+    color: white;
+}
+
+.comfort-strip p {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.comfort-strip i {
+    margin-right: 8px;
+}
+.comfort-section {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    padding: 80px 20px;
+    text-align: center;
+    color: #ffffff;
+    margin-top: 80px;
+}
+
+.comfort-content {
+    max-width: 700px;
+    margin: auto;
+    animation: fadeUp 1s ease;
+}
+
+.comfort-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #ffe6e6;
+}
+
+.comfort-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.comfort-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    opacity: 0.95;
+}
+.pms-footer {
+    background: #0b3558;
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.footer-quote {
+    font-style: italic;
+    opacity: 0.8;
+}
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ================================
+   Closing / Motivation Section
+================================ */
+
+.closing-section {
+    position: relative;
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #eaf7ff,
+        #f7fcff
+    );
+    border-top: 1px solid rgba(13, 110, 253, 0.15);
+}
+
+/* Soft glow background */
+.closing-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at center,
+        rgba(13, 110, 253, 0.12),
+        transparent 70%
+    );
+    z-index: 0;
+}
+
+/* Ensure content stays above glow */
+.closing-section * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Heart icon */
+.closing-section .heart-icon {
+    font-size: 46px;
+    margin-bottom: 18px;
+    display: inline-block;
+    animation: heartbeat 2.4s infinite ease-in-out;
+}
+
+/* Heading */
+.closing-section h2 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #0d6efd;
+    margin-bottom: 18px;
+}
+
+/* Main text */
+.closing-section p {
+    max-width: 780px;
+    margin: 0 auto 20px;
+    font-size: 1.12rem;
+    line-height: 1.8;
+    color: #4a617a;
+}
+
+/* Quote text */
+.closing-section .quote {
+    font-style: italic;
+    font-size: 1.05rem;
+    color: #6c8fbf;
+    margin-top: 24px;
+}
+
+/* Heartbeat animation */
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+        opacity: 0.85;
+    }
+    50% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.85;
+    }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .closing-section {
+        padding: 65px 16px;
+    }
+
+    .closing-section h2 {
+        font-size: 2rem;
+    }
+
+    .closing-section p {
+        font-size: 1rem;
+    }
+}
+/* ===============================
+   DASHBOARD BASE
+================================ */
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #eaf6ff, #f8fcff);
+    color: #1f2937;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.main-header {
+    background: linear-gradient(90deg, #1e88e5, #42a5f5);
+    color: #fff;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header nav a {
+    color: #e3f2fd;
+    text-decoration: none;
+    margin-left: 24px;
+    font-weight: 500;
+    position: relative;
+}
+
+.main-header nav a.active,
+.main-header nav a:hover {
+    color: #ffffff;
+}
+
+.main-header nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: 0.3s;
+}
+
+.main-header nav a:hover::after,
+.main-header nav a.active::after {
+    width: 100%;
+}
+
+/* ===============================
+   DASHBOARD CONTAINER
+================================ */
+.dashboard-container {
+    padding: 40px;
+}
+
+/* ===============================
+   STATS GRID
+================================ */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-bottom: 50px;
+}
+
+/* ===============================
+   GLASS CARD
+================================ */
+.glass {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   STAT CARD
+================================ */
+.stat-card {
+    padding: 28px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card i {
+    font-size: 34px;
+    color: #1e88e5;
+    margin-bottom: 10px;
+}
+
+.stat-card h3 {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #555;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #0d47a1;
+}
+
+/* ===============================
+   CHARTS
+================================ */
+.charts-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.chart-card {
+    padding: 24px;
+}
+
+.chart-card h3 {
+    text-align: center;
+    margin-bottom: 16px;
+    color: #1e88e5;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer {
+    margin-top: 60px;
+    padding: 20px;
+    text-align: center;
+    background: linear-gradient(90deg, #1e88e5, #42a5f5);
+    color: #fff;
+}
+
+/* ===============================
+   FADE-IN ANIMATION
+================================ */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.9s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Dashboard Chart Card */
+.chart-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 20px;
+    max-width: 520px;
+    margin: 40px auto;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Chart size control */
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 300px;   /* 🔑 THIS CONTROLS SIZE */
+}
+
+/* Canvas must respect container */
+.chart-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+/* ================= DASHBOARD ================= */
+.dashboard {
+    padding: 4rem 6%;
+    background: linear-gradient(to bottom, #f0f9ff, #ffffff);
+}
+
+/* ---------- Stats Grid ---------- */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.stat-card {
+    padding: 2rem;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.stat-card h4 {
+    font-size: 1rem;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card span {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+/* ---------- Chart Section ---------- */
+.chart-section {
+    max-width: 900px;
+    margin: auto;
+    padding: 3rem;
+    border-radius: 24px;
+    text-align: center;
+}
+
+.chart-section h2 {
+    font-size: 1.8rem;
+    color: #1e40af;
+    margin-bottom: 0.5rem;
+}
+
+.chart-subtitle {
+    color: #64748b;
+    margin-bottom: 2rem;
+}
+
+/* Chart size control */
+.chart-wrapper {
+    position: relative;
+    width: 100%;
+    height: 380px;
+}
+
+/* ---------- Glassmorphism ---------- */
+.glass {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Fade-in Animation ---------- */
+.fade-in {
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ================= ROOT VARIABLES ================= */
+:root {
+    --primary: #2563eb;
+    --secondary: #06b6d4;
+    --accent: #22c55e;
+    --danger: #ef4444;
+
+    --bg-main: #f4f9ff;
+    --glass-bg: rgba(255, 255, 255, 0.55);
+    --glass-border: rgba(255, 255, 255, 0.25);
+
+    --text-dark: #0f172a;
+    --text-muted: #475569;
+
+    --radius-lg: 20px;
+    --radius-md: 14px;
+}
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+    color: var(--text-dark);
+}
+
+/* ================= HEADER ================= */
+.main-header {
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: 500;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    bottom: -6px;
+    left: 0;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+/* ================= PAGE SECTION ================= */
+.doctors-page {
+    padding: 80px 8%;
+}
+
+/* ================= INTRO ================= */
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h1 {
+    font-size: 42px;
+    font-weight: 700;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-header p {
+    max-width: 700px;
+    margin: 18px auto 0;
+    font-size: 18px;
+    color: var(--text-muted);
+}
+
+/* ================= GRID ================= */
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+}
+
+/* ================= DOCTOR CARD ================= */
+.doctor-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(18px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    padding: 30px 26px;
+    text-align: center;
+    position: relative;
+    transition: all 0.4s ease;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.doctor-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 30px 60px rgba(37, 99, 235, 0.25);
+}
+
+/* ================= AVATAR ================= */
+.doctor-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 36px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= TEXT ================= */
+.doctor-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.specialization {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(37, 99, 235, 0.1);
+    color: var(--primary);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.doctor-meta {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin: 6px 0;
+}
+
+.doctor-meta i {
+    color: var(--secondary);
+    margin-right: 6px;
+}
+
+.experience {
+    margin: 12px 0;
+    font-size: 15px;
+}
+
+.doctor-desc {
+    font-size: 14.5px;
+    color: #334155;
+    line-height: 1.6;
+    margin: 14px 0 22px;
+}
+
+/* ================= BUTTON ================= */
+.btn-primary {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: var(--radius-md);
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, var(--secondary), var(--primary));
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(6, 182, 212, 0.4);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    margin-top: 80px;
+    padding: 40px 20px;
+    background: linear-gradient(90deg, #0f172a, #1e293b);
+    text-align: center;
+    color: #cbd5f5;
+}
+
+.footer-quote {
+    font-style: italic;
+    font-size: 14px;
+    margin-top: 8px;
+    opacity: 0.85;
+}
+
+/* ================= ANIMATIONS ================= */
+.fade-up {
+    animation: fadeUp 1s ease both;
+}
+
+.fade-in {
+    animation: fadeIn 1.2s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .section-header h1 {
+        font-size: 32px;
+    }
+
+    .main-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+.btn-primary {
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+/* ================= ROOT THEME ================= */
+:root {
+    --primary: #2563eb;
+    --secondary: #06b6d4;
+    --accent: #22c55e;
+    --danger: #ef4444;
+    --glass-bg: rgba(255, 255, 255, 0.75);
+    --blur: blur(16px);
+    --radius: 18px;
+    --shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    --text-dark: #1f2937;
+}
+
+/* ================= PAGE BACKGROUND ================= */
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(135deg, #e0f2fe, #ecfeff);
+    color: var(--text-dark);
+}
+
+/* ================= HEADER ================= */
+.main-header {
+    text-align: center;
+    padding: 3rem 1rem 2rem;
+}
+
+.main-header h1 {
+    font-size: 2.4rem;
+    color: var(--primary);
+}
+
+.main-header p {
+    opacity: 0.8;
+    font-size: 1.1rem;
+}
+
+/* ================= FORM SECTION ================= */
+.patient-form-section {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem 4rem;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 520px;
+    background: var(--glass-bg);
+    backdrop-filter: var(--blur);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 2.5rem;
+    animation: fadeUp 0.8s ease;
+}
+
+.form-card h2 {
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.form-subtitle {
+    text-align: center;
+    font-size: 0.95rem;
+    opacity: 0.8;
+    margin-bottom: 2rem;
+}
+
+/* ================= FORM ELEMENTS ================= */
+.form-group {
+    margin-bottom: 1.3rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+.form-group i {
+    color: var(--secondary);
+    margin-right: 6px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.8rem 0.9rem;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    outline: none;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* ================= BUTTON ================= */
+.btn-primary {
+    width: 100%;
+    padding: 0.9rem;
+    margin-top: 1.5rem;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.35);
+}
+
+/* ================= FOOTER NOTE ================= */
+.form-note {
+    text-align: center;
+    margin-top: 1.8rem;
+    font-size: 0.9rem;
+    color: var(--accent);
+}
+
+.form-note i {
+    margin-right: 5px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* ================= SUCCESS MODAL ================= */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 2.2rem;
+    border-radius: var(--radius);
+    text-align: center;
+    width: 90%;
+    max-width: 420px;
+    animation: scaleIn 0.4s ease;
+}
+
+.modal-content h3 {
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+}
+
+.modal-content p {
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+.modal-content button {
+    margin-top: 1.5rem;
+    padding: 0.6rem 1.4rem;
+    border-radius: 12px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+/* ================= SUCCESS PAGE ================= */
+
+.success-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2fe, #ecfeff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.success-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    border-radius: 22px;
+    padding: 3rem 2.5rem;
+    max-width: 480px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    animation: fadeUp 0.8s ease;
+}
+
+.success-icon {
+    font-size: 4rem;
+    color: #22c55e;
+    margin-bottom: 1rem;
+}
+
+.success-card h1 {
+    color: #2563eb;
+    margin-bottom: 0.8rem;
+}
+
+.success-message {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin-bottom: 1.4rem;
+}
+
+.success-card blockquote {
+    font-style: italic;
+    color: #16a34a;
+    margin: 1.2rem 0 2rem;
+}
+
+.success-card .btn-primary {
+    display: inline-block;
+    padding: 0.8rem 1.6rem;
+    border-radius: 14px;
+    text-decoration: none;
+}
+/* ================= CREDITS PAGE ================= */
+
+.credits-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2fe, #ecfeff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.credits-card {
+    max-width: 520px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    border-radius: 26px;
+    padding: 3rem 2.5rem;
+    text-align: center;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+    animation: fadeUp 0.9s ease;
+}
+
+.credits-icon {
+    font-size: 4rem;
+    color: #ef4444;
+    margin-bottom: 1rem;
+}
+
+.credits-card h1 {
+    font-size: 2.2rem;
+    color: #2563eb;
+    margin-bottom: 0.8rem;
+}
+
+.credits-text {
+    font-size: 1.05rem;
+    opacity: 0.85;
+    margin-bottom: 1.5rem;
+}
+
+.credits-card blockquote {
+    font-style: italic;
+    font-size: 1rem;
+    color: #16a34a;
+    margin: 1.2rem 0;
+}
+
+.credits-divider {
+    height: 3px;
+    width: 60px;
+    background: linear-gradient(to right, #3b82f6, #22c55e);
+    border-radius: 10px;
+    margin: 1.6rem auto;
+}
+
+.credits-card h2 {
+    color: #1e40af;
+    margin-bottom: 0.6rem;
+}
+
+.credits-message {
+    font-size: 0.95rem;
+    opacity: 0.8;
+    line-height: 1.6;
+    margin-bottom: 1.8rem;
+}
+
+.credits-footer {
+    margin-bottom: 1.6rem;
+}
+
+.credits-footer p {
+    font-weight: 500;
+}
+
+.small-text {
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+/* Reuse existing primary button */
+.credits-card .btn-primary {
+    display: inline-block;
+    padding: 0.8rem 1.6rem;
+    border-radius: 14px;
+}
+/* ==============================
+   NAVIGATION BAR – MODERN UI
+   ============================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    padding: 16px 40px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+/* NAV LINKS */
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+
+    padding: 8px 4px;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.navbar ul li a:hover {
+    color: #0f172a;
+}
+
+/* UNDERLINE ANIMATION */
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 3px;
+
+    background: #0f172a;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+/* ACTIVE PAGE */
+.navbar ul li a.active {
+    color: #0f172a;
+}
+
+.navbar ul li a.active::after {
+    width: 100%;
+}
+
+/* ==============================
+   RESPONSIVE NAV
+   ============================== */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar {
+        padding: 14px 20px;
+    }
+}
+.section-header h1 {
+    font-size: 42px;
+    font-weight: 700;
+
+    background: linear-gradient(
+        90deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
