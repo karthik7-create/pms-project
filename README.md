@@ -56,14 +56,10 @@ I gained hands-on experience in:
 -> Writing clean, maintainable code
 -> Debugging real-world issues
 
-📸 Application Screenshots
-
-![Home page]    (screenshots/pms-homepage.ss.png)
-![dashboard]
-![patient Registration ]
-![Doctors page]
-![Success page]
-
+👨‍💻 Author
+Karthik
+Instrumentation Engineering Graduate
+Aspiring Java / Backend Developer
 
 
 
